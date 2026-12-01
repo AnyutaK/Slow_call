@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153e36">
+  <title>Slow Call — a little time on the line</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="wordmark" href="./index.html" aria-label="Slow Call home"><span class="brand-symbol" aria-hidden="true">✳</span> slow call<span class="brand-dot">®</span></a>
+      <span class="header-note">A LITTLE TIME ON THE LINE</span>
+      <div class="music-panel">
+        <div class="music-controls">
+          <button id="music-prev" class="track-nav" aria-label="Previous jazz track" title="Previous track">⏮</button>
+          <button id="sound" class="sound" aria-pressed="false" aria-controls="jazz"><span aria-hidden="true">♫</span> Play jazz</button>
+          <button id="music-next" class="track-nav" aria-label="Next jazz track" title="Next track">⏭</button>
+          <details id="playlist-menu" class="playlist-menu">
+            <summary aria-label="Open jazz playlist" title="Jazz playlist">☷</summary>
+            <div class="playlist-popover">
+              <div class="playlist-heading"><span>SLOW CALL RADIO</span><span>4 TRACKS</span></div>
+              <ol id="playlist" aria-label="Jazz tracks"></ol>
+              <label class="music-volume" for="music-volume">Volume <input id="music-volume" type="range" min="0" max="100" value="25" aria-label="Jazz volume"></label>
+              <p>Kevin MacLeod · <a href="audio/CREDITS.txt" target="_blank" rel="noopener">Music credits</a></p>
+            </div>
+          </details>
+        </div>
+        <span id="music-status" class="music-status" role="status" aria-live="polite"></span>
+      </div>
+    </header>
+    <audio id="jazz" src="audio/lobby-time.mp3" preload="none"></audio>
+    <main>
+      <section class="intro" aria-labelledby="title">
+        <span class="eyebrow"><span aria-hidden="true"></span> A NOTE FROM THE OPERATOR &nbsp; / &nbsp; A LITTLE OLD-FASHIONED MAGIC</span>
+        <h1 id="title">Good things <br>take a <em>little spin.</em></h1>
+        <p>A familiar voice. A slower hello.<br> Dial it the old-fashioned way.</p>
+        <div class="instructions">
+          <div><span>01</span><p><strong>Give it a spin</strong>Drag a digit clockwise to the stop.</p></div>
+          <div><span>02</span><p><strong>Let it come back</strong>Release, then dial the next digit.</p></div>
+          <div><span>03</span><p><strong>Make the connection</strong>Tap the receiver to open your dialler.</p></div>
+        </div>
+        <div class="small-note"><span class="dot"></span> A familiar ritual, rediscovered.</div>
+      </section>
+
+      <section class="phone-section" aria-label="Rotary telephone">
+        <div class="display-caption" aria-hidden="true"><span>THE EVERYDAY CLASSIC</span><span>EST. RIGHT NOW</span></div>
+        <div class="telephone">
+          <div class="cradle" aria-hidden="true"><i></i><i></i></div>
+          <a id="receiver" class="receiver" role="button" tabindex="0" aria-disabled="true" aria-label="Open phone dialler with your number">
+            <svg viewBox="0 0 480 150" aria-hidden="true">
+              <defs>
+                <linearGradient id="receiverPaint" x1="0" y1="0" x2="0.08" y2="1"><stop stop-color="#8d605d"/><stop offset=".11" stop-color="#714148"/><stop offset=".27" stop-color="#5c3039"/><stop offset=".62" stop-color="#48232c"/><stop offset=".88" stop-color="#301a21"/><stop offset="1" stop-color="#1f1419"/></linearGradient>
+                <linearGradient id="handleShine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8e2ce" stop-opacity=".24"/><stop offset="1" stop-color="#ecc0a7" stop-opacity="0"/></linearGradient>
+                <linearGradient id="earcap" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6d4246"/><stop offset=".25" stop-color="#42252e"/><stop offset=".8" stop-color="#25181e"/><stop offset="1" stop-color="#57313a"/></linearGradient>
+              </defs>
+              <path d="M25 105 C24 85 30 57 45 45 C63 30 101 30 116 42 L137 62 C192 51 288 51 343 62 L364 42 C379 30 417 30 435 45 C450 57 456 85 455 105 L448 122 C443 136 365 136 359 122 L350 103 C294 87 186 87 130 103 L121 122 C115 136 37 136 32 122 Z" fill="url(#receiverPaint)" stroke="#2d1b22" stroke-width="1.2"/>
+              <path d="M135 64 C195 53 285 53 345 64 L345 74 C282 63 198 63 135 74 Z" fill="url(#handleShine)"/>
+              <path d="M45 48 C60 36 96 36 112 46 M368 46 C384 36 420 36 435 48" fill="none" stroke="#e4c5ae" stroke-width="1" opacity=".24"/>
+              <path d="M27 104 Q77 116 127 104 L122 121 Q77 137 32 121 Z M353 104 Q403 116 453 104 L448 121 Q403 137 358 121 Z" fill="url(#earcap)" stroke="#29191e" stroke-width=".8"/>
+              <path d="M31 111 Q77 124 123 111 M357 111 Q403 124 449 111" fill="none" stroke="#b08678" stroke-width=".6" opacity=".38"/>
+              <path d="M34 119 Q77 131 120 119 M360 119 Q403 131 446 119" fill="none" stroke="#120e12" stroke-width="1.2" opacity=".8"/>
+            </svg>
+            <span class="receiver-label">LIFT RECEIVER <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="phone-body">
+            <svg class="case-shell" viewBox="0 0 440 420" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="casePaint" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#875b5c"/><stop offset=".18" stop-color="#67383f"/><stop offset=".55" stop-color="#582c36"/><stop offset=".88" stop-color="#40212c"/><stop offset="1" stop-color="#291b23"/></linearGradient>
+                <linearGradient id="caseEdge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#513039"/><stop offset=".2" stop-color="#321e27"/><stop offset="1" stop-color="#22171c"/></linearGradient>
+                <radialGradient id="caseLight" cx=".25" cy=".08" r=".85"><stop stop-color="#f8e2ca" stop-opacity=".13"/><stop offset=".65" stop-color="#e4c4a9" stop-opacity="0"/></radialGradient>
+              </defs>
+              <path d="M55 360 L385 360 L394 397 Q393 414 376 416 L65 416 Q48 414 46 397 Z" fill="#211b1b"/>
+              <path d="M99 10 H341 Q371 10 379 40 L426 338 Q434 377 403 398 Q393 405 370 406 H70 Q47 405 37 398 Q6 377 14 338 L61 40 Q69 10 99 10 Z" fill="url(#casePaint)" stroke="#37242a" stroke-width="2"/>
+              <path d="M14 343 Q40 365 73 366 H367 Q400 365 426 343 L426 357 Q422 396 381 404 H59 Q18 396 14 357 Z" fill="url(#caseEdge)"/>
+              <path d="M99 12 H341 Q368 12 376 42 L421 332 Q428 349 402 358 Q384 365 363 365 H77 Q56 365 38 358 Q12 349 19 332 L64 42 Q72 12 99 12 Z" fill="url(#caseLight)"/>
+              <path d="M26 334 L71 45 Q78 21 102 20 H330" fill="none" stroke="#d5ad9c" stroke-opacity=".24" stroke-width="1.2"/>
+              <path d="M17 346 Q43 368 76 369 H364 Q397 368 423 346" fill="none" stroke="#b38b7c" stroke-opacity=".18" stroke-width=".8"/>
+              <path d="M24 375 Q43 397 78 397 H362 Q397 397 416 375" fill="none" stroke="#140f15" stroke-opacity=".75" stroke-width="1.5"/>
+            </svg>
+            <div class="dial-wrap">
+              <svg id="dial" viewBox="0 0 360 360" role="group" aria-label="Rotary dial. Drag a digit clockwise to the stop, or tap a digit to dial it." tabindex="-1">
+                <defs>
+                  <radialGradient id="dialBase" cx=".42" cy=".3" r=".85"><stop stop-color="#f5eddb"/><stop offset=".65" stop-color="#e5dac3"/><stop offset="1" stop-color="#cbbd9e"/></radialGradient>
+                  <linearGradient id="metal" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#a49371"/><stop offset=".18" stop-color="#f0e7d1"/><stop offset=".33" stop-color="#bcac8c"/><stop offset=".49" stop-color="#a39376"/><stop offset=".6" stop-color="#dfd4bd"/><stop offset=".75" stop-color="#c3b494"/><stop offset="1" stop-color="#75674f"/></linearGradient>
+                  <linearGradient id="rimMetal" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#f3ead7"/><stop offset=".2" stop-color="#796e5a"/><stop offset=".45" stop-color="#d8ccb3"/><stop offset=".7" stop-color="#544a3d"/><stop offset="1" stop-color="#b0a080"/></linearGradient>
+                  <radialGradient id="holeWell" cx=".45" cy=".15" r=".9"><stop stop-color="#141613"/><stop offset=".6" stop-color="#292b25"/><stop offset=".86" stop-color="#3d3c31"/><stop offset="1" stop-color="#9b8e74"/></radialGradient>
+                  <linearGradient id="holeBevel" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#655943"/><stop offset=".35" stop-color="#85775d"/><stop offset=".65" stop-color="#d1c3a3"/><stop offset="1" stop-color="#f0e3c5"/></linearGradient>
+                  <mask id="holes"><rect width="360" height="360" fill="white"/><g id="hole-mask"></g></mask>
+                </defs>
+                <circle cx="180" cy="180" r="177" fill="#241f1d"/>
+                <circle cx="180" cy="180" r="174" fill="url(#rimMetal)"/>
+                <circle cx="180" cy="180" r="169" fill="url(#dialBase)" stroke="#6b604c" stroke-width="1"/>
+                <circle cx="180" cy="180" r="166" fill="none" stroke="#fbf2dc" stroke-width=".6" opacity=".6"/>
+                <g id="labels"></g>
+                <circle cx="180" cy="180" r="137" fill="#352e26"/>
+                <g id="wheel">
+                  <g mask="url(#holes)" pointer-events="none">
+                    <circle cx="180" cy="180" r="137" fill="url(#metal)" stroke="#7f7057" stroke-width="2"/>
+                    <g id="machined-lines"></g>
+                    <circle cx="180" cy="180" r="134" fill="none" stroke="#eee5cf" stroke-width=".7" opacity=".7"/>
+                  </g>
+                  <g id="finger-finishes" pointer-events="none"></g>
+                  <g id="finger-holes"></g>
+                  <circle cx="180" cy="180" r="80" fill="none" stroke="#625540" stroke-width="1"/>
+                  <circle cx="180" cy="180" r="78" fill="none" stroke="#e8dcc0" stroke-width=".8"/>
+                </g>
+                <circle cx="180" cy="180" r="74" fill="url(#rimMetal)" stroke="#4c4538"/>
+                <circle cx="180" cy="180" r="67" fill="#e9dfc7" stroke="#8a7e67" stroke-width="1"/>
+                <circle cx="180" cy="180" r="62" fill="none" stroke="#b5a98e" stroke-width=".6"/>
+                <path d="M140 164 H220 M140 204 H220" stroke="#ae9d7e" stroke-width=".5"/>
+                <text x="180" y="154" text-anchor="middle" class="badge-small">SLOW CALL</text>
+                <text x="180" y="195" text-anchor="middle" class="badge-title">S/C</text>
+                <text x="180" y="218" text-anchor="middle" class="badge-small">ROTARY TELEPHONE</text>
+                <path d="M135 139 Q178 119 217 143" fill="none" stroke="#fff9e7" stroke-width="9" opacity=".08" pointer-events="none"/>
+                <g transform="rotate(15 180 180)" pointer-events="none"><path d="M307 169 L346 169 Q350 169 351 174 L351 188 Q350 192 346 192 L307 192 Z" fill="#372e24"/><path d="M309 169 L344 169 Q348 169 349 174 L349 184 Q349 188 344 188 L309 188 Z" fill="url(#rimMetal)" stroke="#7a6b52" stroke-width=".7"/><path d="M312 171 H343" stroke="#f6edda" stroke-width=".7"/><circle cx="341" cy="179" r="2.6" fill="#7c705c" stroke="#cabc9e" stroke-width=".6"/><path d="M339 180 L343 178" stroke="#3f382f" stroke-width=".8"/></g>
+              </svg>
+            </div>
+            <div class="maker-mark"><span class="maker-logo">slow call</span><span class="model-number">ROTARY TELEPHONE · THE MAKER'S EDITION </span></div>
+          </div>
+          <svg class="cord" viewBox="0 0 480 95" aria-hidden="true"><path d="M430 5 Q462 20 451 43 Q448 55 435 51 Q422 47 433 40 Q448 34 448 50 Q447 64 432 59 Q417 53 429 48 Q444 43 442 62 Q440 74 425 67 Q411 61 424 57 Q439 52 435 71 Q431 83 416 75 Q404 68 416 66 Q430 64 426 80 Q421 91 405 82 Q391 75 406 74 Q420 74 412 86 Q395 101 363 86 Q345 78 328 83" fill="none" stroke="#552c27" stroke-width="5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="number-card">
+          <div class="card-heading"><label for="number">WHO’S ON THE OTHER END?</label><span aria-hidden="true">Somewhere, <i>Someone</i></span></div>
+          <div class="number-row">
+            <input id="number" type="tel" inputmode="tel" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Dial a little hello…" aria-describedby="number-help status">
+            <button id="backspace" class="icon-button" aria-label="Delete last digit" disabled>⌫</button>
+          </div>
+          <div class="number-tools"><span id="number-help">Spin the dial, or type here</span><button id="clear" disabled>Clear number</button></div>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite">Drag a number clockwise to the stop, then let go.</p>
+        <details class="keypad-details"><summary>Use the keypad <span aria-hidden="true">＋</span></summary>
+          <div id="keypad" class="keypad" aria-label="Alternative keypad"></div>
+        </details>
+        <p class="handoff-note">Your phone handles the call. This page only passes it the number.</p>
+        <p class="music-credit">On the radio: <a id="music-track-credit" href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600054" target="_blank" rel="noopener noreferrer">“Lobby Time” — Kevin MacLeod</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+      </section>
+    </main>
+    <footer><span>MADE FOR THE MOMENTS BETWEEN.</span><span>Some things are worth calling about. <i aria-hidden="true">↗</i></span></footer>
+  </div>
+</body>
+</html>

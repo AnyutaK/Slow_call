@@ -1,0 +1,32 @@
+"Lobby Time" — Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+Track: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600054
+Original audio: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lobby%20Time.mp3
+ISRC: USUAN1600054
+
+"Jazz Brunch" — Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+Track: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700074
+Original audio: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jazz%20Brunch.mp3
+ISRC: USUAN1700074
+
+"Bossa Antigua" — Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+Track: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700069
+Original audio: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bossa%20Antigua.mp3
+ISRC: USUAN1700069
+
+"George Street Shuffle" — Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+Track: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300035
+Original audio: https://incompetech.com/music/royalty-free/mp3-royaltyfree/George%20Street%20Shuffle.mp3
+ISRC: USUAN1300035
+
+All MP3 files are distributed unchanged. The app adjusts playback volume and
+advances through the playlist, returning to the first song after the last.
+No endorsement by the artist is implied.
+Keep this credit and the visible linked attribution when redistributing.
