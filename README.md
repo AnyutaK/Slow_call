@@ -2,8 +2,10 @@
 *Good things take a little spin.*
 
 A little nostalgia, one digit at a time.
+
 **Slow Call** is a vintage-inspired rotary telephone dialer that brings the charm of old-fashioned calling to the modern web. With a functional rotary dial, a warm retro aesthetic, and a built-in jazz playlist, it makes something as ordinary as dialing a number feel a little more special.
 
+🌐 [Try Slow Call Live](https://anyutak.github.io/Slow_call/)
 ## Features
 - **Interactive Rotary Dial** — Drag the dial clockwise and release to enter a digit, complete with a satisfying return animation.
 - **Real Phone Integration** — Opens your device's calling app with the dialed number using `tel:` links.
